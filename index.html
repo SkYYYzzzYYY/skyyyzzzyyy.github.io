@@ -25,7 +25,44 @@
     </div>
     <small><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1 3 9 2v7H1zm9-1L19 1v8h-9zM1 10h8v8l-8-1zm9 0h9v9l-9-1z"/></svg>Windows 10 / 11 x64 <span>·</span> EXE <span>·</span> 4,7 МБ</small>
   </main>
-  <footer>Неофициальный клиент Minecraft. Не связан с Mojang или Microsoft.</footer>
+  <footer>
+    <div>Неофициальный клиент Minecraft. Не связан с Mojang или Microsoft.</div>
+    <button class="glass" id="news" aria-haspopup="dialog" aria-controls="changes">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v5h5M3.3 10a9 9 0 1 1 1.5 7M12 7v5l3 2"/></svg>
+      Что нового <b>1.2.0</b>
+    </button>
+  </footer>
+  <dialog id="changes" aria-labelledby="changesTitle">
+    <div class="toolbar"><strong id="changesTitle">История изменений</strong><button class="close" aria-label="Закрыть">×</button></div>
+    <div class="releases" tabindex="0" role="region" aria-label="Изменения по версиям">
+      <section>
+        <h2><b>1.2.0</b> Автообновления</h2>
+        <ul>
+          <li>При запуске лаунчер проверяет обновления и сам загружает новую версию.</li>
+          <li>Перед запуском Sky Client проверяет подпись и целостность сборки.</li>
+          <li>При сбое сети можно открыть уже установленную версию. Миры, настройки и свои моды сохраняются.</li>
+        </ul>
+        <p>Если у тебя версия 1.0 или 1.1, скачай лаунчер с сайта ещё раз, чтобы включить автообновления.</p>
+      </section>
+      <section>
+        <h2><b>1.1.0</b> Установка с нуля</h2>
+        <ul>
+          <li>Лаунчер сам скачивает Minecraft 1.21.11, Java 21, Fabric и игровые ресурсы. Dawn больше не нужен.</li>
+          <li>Появились индикатор загрузки и кнопка отмены. При повторном запуске готовые файлы сохраняются, а повреждённые скачиваются заново.</li>
+        </ul>
+      </section>
+      <section>
+        <h2><b>1.0.0</b> Первый выпуск</h2>
+        <ul>
+          <li>Отдельный лаунчер для Windows с сохранением ника, Fabric API и Sky Visuals.</li>
+          <li>Свои моды Fabric можно перетащить в окно или добавить через кнопку «Моды».</li>
+          <li>Настраиваемый HUD, управление музыкой в чате и уведомления о действиях игроков.</li>
+          <li>Объёмный туман, выбор погоды и времени суток, эффекты ударов и тренировочный игрок.</li>
+          <li>FT Helper с предпросмотром и таймерами трапок и пластов.</li>
+        </ul>
+      </section>
+    </div>
+  </dialog>
   <dialog id="gallery" aria-labelledby="caption">
     <div class="toolbar"><strong id="caption"></strong><button class="close" aria-label="Закрыть">×</button></div>
     <div class="picture"><img id="photo" alt=""></div>

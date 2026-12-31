@@ -23,6 +23,10 @@ el("gallery").onkeydown = event => {
 };
 if (donationUrl) el("donate").href = donationUrl;
 else el("donate").onclick = event => { event.preventDefault(); el("support").showModal(); };
+el("news").onclick = () => {
+  el("changes").showModal();
+  el("changes").querySelector(".releases").scrollTop = 0;
+};
 for (const dialog of document.querySelectorAll("dialog")) {
   dialog.querySelector(".close").onclick = () => dialog.close();
   dialog.onclick = event => {
