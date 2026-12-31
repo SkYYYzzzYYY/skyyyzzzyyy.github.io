@@ -1,0 +1,54 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#6affd1;--gutter:clamp(24px,7vw,140px)}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding:0 var(--gutter);color:#fff;font:16px/1.5 "Segoe UI",Arial,sans-serif;background:#061528}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(0deg,#020b19ce,transparent 37%,transparent 80%,#040e2038),linear-gradient(90deg,#020c1bea 1%,#031329a8 34%,#06182b15 73%),url(assets/sky.png) center 46%/cover}
+header,.brand,.version,.actions,a,button,small,.toolbar,.switch{display:flex;align-items:center}
+header,.toolbar{justify-content:space-between}
+header{padding-top:clamp(22px,5vh,54px)}
+.brand{gap:12px;font-size:23px;font-weight:700;letter-spacing:-.7px}
+.brand svg{width:39px;color:var(--mint)}
+a,button{justify-content:center;gap:11px;text-decoration:none;cursor:pointer;font:inherit;font-weight:600;color:white;border:0;transition:background .22s,transform .22s cubic-bezier(.2,.8,.2,1)}
+a svg,button svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.glass,dialog{background:linear-gradient(115deg,#20364c99,#0a192d9c);border:1px solid #dbedff47;backdrop-filter:blur(18px);box-shadow:0 10px 40px #03102221,inset 0 1px #fff1}
+.support{height:45px;padding:0 20px;gap:9px;border-radius:24px;font-size:15px}
+.support svg{color:var(--mint);width:18px}
+main{margin:auto 0;padding:62px 0 84px;animation:enter .65s cubic-bezier(.2,.75,.2,1)}
+@keyframes enter{from{opacity:.9;transform:translateY(8px)}}
+.version,small{gap:10px;font-size:15px;font-weight:500;letter-spacing:.15px;color:#dce8f3}
+.version i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 15px #59ffd798}
+span{opacity:.7}
+h1{font-size:clamp(78px,8.6vw,148px);font-weight:800;letter-spacing:-.065em;line-height:1.1;margin:13px 0 22px -.045em}
+em{font-style:normal;color:var(--mint)}
+p{font-size:clamp(18px,1.4vw,24px);color:#e2eaf5;line-height:1.55;margin:0;text-shadow:0 2px 9px #021023}
+.actions{gap:14px;margin:36px 0 16px}
+.actions>*{height:60px;border-radius:15px;font-size:18px;padding:0 27px}
+.primary{min-width:204px;background:var(--mint);color:#05242c;font-weight:700;box-shadow:0 10px 40px #2affc21c}
+.primary svg{stroke-width:2}
+small{font-size:14px;color:#b9c9d9;gap:9px}
+small svg{width:15px}
+footer{padding-bottom:30px;font-size:13px;color:#acc0d2}
+dialog{background:#07192dea;color:white;border-radius:20px;padding:14px 20px;width:min(940px,94vw);max-width:96vw;box-shadow:0 20px 80px #0006}
+dialog::backdrop{background:#010810ba;backdrop-filter:blur(7px)}
+dialog button{background:transparent;font-size:24px;width:40px;height:40px;border-radius:12px}
+.toolbar{font-size:18px;margin:0 0 12px 4px}
+.switch{justify-content:center;gap:24px;margin-top:12px;font-variant-numeric:tabular-nums}
+.picture{height:min(61vh,55vw);display:flex;align-items:center}
+.picture img{display:block;width:100%;height:100%;min-height:0;object-fit:contain;border-radius:10px}
+#support{max-width:min(400px,94vw);padding:22px}
+#support p{font-size:16px;margin:0 5px 8px}
+:focus-visible{outline:3px solid white;outline-offset:4px}
+@media(hover:hover){
+ a:hover,button:hover{transform:translateY(-2px);background-color:#ffffff21}
+ .primary:hover{background:#94ffde}
+}
+a:active,button:active{transform:scale(.97)}
+@media(max-width:680px){
+ body:before{background:linear-gradient(0deg,#031021 2%,#031021c9 37%,#02102022 78%,#02091866),url(assets/sky.png) 67% center/cover}
+ .brand{gap:7px;font-size:18px}.brand svg{width:30px}.support{font-size:13px;padding:0 13px;height:38px;gap:6px}.support svg{width:15px}
+ main{margin:auto 0 0;padding:clamp(110px,29vh,310px) 0 10vh}
+ h1{font-size:16vw;margin:8px 0 15px}p{font-size:16px}p br{display:none}
+ .actions{gap:10px;margin:26px 0 14px}.actions>*{flex:1;min-width:0;height:52px;padding:0 5px;gap:7px;font-size:15px;border-radius:13px}
+ .actions svg{width:18px}small,footer{font-size:12px}.version{font-size:14px}
+ footer{padding-bottom:18px}dialog{padding:10px}.picture{height:52vw}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

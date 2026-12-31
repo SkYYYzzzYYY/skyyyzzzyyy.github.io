@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061528">
+  <title>Sky Client — Minecraft 1.21.11</title>
+  <meta name="description" content="Клиент для Minecraft Java 1.21.11 с настраиваемым HUD, атмосферой и эффектами. Скачать Sky Client для Windows x64.">
+  <link rel="icon" href="assets/sky.ico">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 44 36" aria-hidden="true"><path fill="currentColor" d="M0 30 15 6l12 19-8-4-4-6-9 15zm30-28 1.4 4.5L36 8l-4.6 1.4L30 14l-1.5-4.6L24 8l4.5-1.5z"/><path fill="white" d="M8 34 29 16l13 18h-7l-7-10-11 10z"/></svg>Sky Client</div>
+    <a class="support glass" href="#support" id="donate"><svg viewBox="0 0 24 24"><path d="M12 21 3.5 12.5C-2 6.5 6.5 0 12 6.3 17.5 0 26 6.5 20.5 12.5Z"/></svg>Поддержать</a>
+  </header>
+  <main>
+    <div class="version"><i></i>Minecraft 1.21.11 <span>·</span> Fabric</div>
+    <h1>Sky <em>Client</em></h1>
+    <p>Настрой HUD, погоду и эффекты под себя. <br>Лаунчер сам установит игру, Java и&nbsp;Sky&nbsp;Visuals.</p>
+    <div class="actions">
+      <a class="primary" id="download" href="SkyClient.exe" download="SkyClient.exe"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></svg>Скачать</a>
+      <button class="glass" id="show"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 4-5 5 6"/></svg>Скриншоты</button>
+    </div>
+    <small><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1 3 9 2v7H1zm9-1L19 1v8h-9zM1 10h8v8l-8-1zm9 0h9v9l-9-1z"/></svg>Windows 10 / 11 x64 <span>·</span> EXE <span>·</span> 4,7 МБ</small>
+  </main>
+  <footer>Неофициальный клиент Minecraft. Не связан с Mojang или Microsoft.</footer>
+  <dialog id="gallery" aria-labelledby="caption">
+    <div class="toolbar"><strong id="caption"></strong><button class="close" aria-label="Закрыть">×</button></div>
+    <div class="picture"><img id="photo" alt=""></div>
+    <div class="switch"><button id="prev" aria-label="Предыдущий скриншот">←</button><span id="count" aria-live="polite"></span><button id="next" aria-label="Следующий скриншот">→</button></div>
+  </dialog>
+  <dialog id="support" aria-labelledby="thanks">
+    <div class="toolbar"><strong id="thanks">Спасибо за поддержку!</strong><button class="close" aria-label="Закрыть">×</button></div>
+    <p>Донаты пока не подключены. Можно поделиться Sky Client с друзьями.</p>
+  </dialog>
+</body>
+</html>
