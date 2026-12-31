@@ -29,12 +29,21 @@
     <div>Неофициальный клиент Minecraft. Не связан с Mojang или Microsoft.</div>
     <button class="glass" id="news" aria-haspopup="dialog" aria-controls="changes">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v5h5M3.3 10a9 9 0 1 1 1.5 7M12 7v5l3 2"/></svg>
-      Что нового <b>1.2.1</b>
+      Что нового <b>1.2.2</b>
     </button>
   </footer>
   <dialog id="changes" aria-labelledby="changesTitle">
     <div class="toolbar"><strong id="changesTitle">История изменений</strong><button class="close" aria-label="Закрыть">×</button></div>
     <div class="releases" tabindex="0" role="region" aria-label="Изменения по версиям">
+      <section>
+        <h2><b>1.2.2</b> Hit Effect и таймеры FT Helper</h2>
+        <ul>
+          <li>Full и Scan запускаются при атаке по игроку, даже если сервер скрывает ID атакующего. Эффект может появиться и при отклонённом сервером ударе.</li>
+          <li>FT Helper проверяет блоки до конца отсчёта и убирает таймер, когда трапка или пласт исчезают.</li>
+          <li>Повторная установка трапки и пол из пласта внутри неё учитываются по расходу предмета или началу перезарядки. Таймер пола под ногами виден под таймером трапки.</li>
+          <li>Лаунчер поддерживает отдельные подписанные обновления Sky Visuals.</li>
+        </ul>
+      </section>
       <section>
         <h2><b>1.2.1</b> Item Highlighter, два HUD и исправления FT Helper</h2>
         <ul>
